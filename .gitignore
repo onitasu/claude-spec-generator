@@ -1,0 +1,3 @@
+# Output folder contents (generated projects)
+output/*
+!output/.gitkeep
