@@ -18,19 +18,36 @@
 
 | リンク | 説明 |
 |--------|------|
-| https://docs.anthropic.com/en/docs/claude-code/slash-commands | カスタムスラッシュコマンドの定義方法 |
-| https://docs.anthropic.com/en/docs/claude-code/skills | Agent Skills の作成と設定 |
-| https://docs.anthropic.com/en/docs/claude-code/sub-agents | Subagents（Task ツール）の使い方 |
-| https://docs.anthropic.com/en/docs/claude-code/hooks | Hooks（PreToolUse/PostToolUse/Stop）の設定 |
-| https://docs.anthropic.com/en/docs/claude-code/tools | 利用可能なツール一覧（AskUserQuestion 含む） |
+| https://code.claude.com/docs/en/slash-commands | カスタムスラッシュコマンドの定義方法 |
+| https://code.claude.com/docs/en/skills | Agent Skills の作成と設定 |
+| https://code.claude.com/docs/en/sub-agents | Subagents（Task ツール）の使い方 |
+| https://code.claude.com/docs/en/hooks | Hooks（PreToolUse/PostToolUse/Stop）の設定 |
+| https://code.claude.com/docs/en/plugins | Plugins の作成と配布 |
+| https://code.claude.com/docs/en/tools | 利用可能なツール一覧（AskUserQuestion 含む） |
 
-### 1.3 日本語版
+### 1.3 ベストプラクティス
 
 | リンク | 説明 |
 |--------|------|
-| https://docs.anthropic.com/ja/docs/claude-code/overview | 概要（日本語） |
-| https://docs.anthropic.com/ja/docs/claude-code/memory | Memory（日本語） |
-| https://docs.anthropic.com/ja/docs/claude-code/slash-commands | コマンド（日本語） |
+| https://code.claude.com/docs/en/best-practices | コンテキスト管理とベストプラクティス |
+| https://code.claude.com/docs/en/permissions | 権限管理とサンドボックス |
+| https://code.claude.com/docs/en/context-management | コンテキスト圧縮戦略 |
+
+### 1.4 MCP（Model Context Protocol）
+
+| リンク | 説明 |
+|--------|------|
+| https://modelcontextprotocol.io/ | MCP 公式サイト |
+| https://code.claude.com/docs/en/mcp | Claude Code での MCP 利用ガイド |
+| https://github.com/modelcontextprotocol | MCP GitHub Organization |
+
+### 1.5 日本語版
+
+| リンク | 説明 |
+|--------|------|
+| https://code.claude.com/docs/ja/overview | 概要（日本語） |
+| https://code.claude.com/docs/ja/memory | Memory（日本語） |
+| https://code.claude.com/docs/ja/slash-commands | コマンド（日本語） |
 
 ---
 
